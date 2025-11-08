@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport"" content="width=device-width, initial-scale=1" />
+  <title>LABUBU Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">LABUBU</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">☰</button>
+        <button id="cartToggle" class="cart-btn" aria-expanded="false" aria-controls="cartPanel" aria-label="Open cart">
+          <svg class="icon-cart" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <path d="M3 3h2l2.5 12h9l2-8H6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10" cy="20" r="1.6" fill="currentColor"/>
+            <circle cx="18" cy="20" r="1.6" fill="currentColor"/>
+          </svg>
+          <span id="cartCount" class="cart-count">0</span>
+        </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#reservations">Reservations</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Fresh Coffee. Warm Pastries. Cozy Vibes.</h1>
+          <p>Artisan roasts, locally sourced treats, and a welcoming space to relax or work.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#menu">See Menu</a>
+            <a class="btn outline" href="#reservations">Reserve a Table</a>
+          </div>
+        </div>
+      </div>
+   
+    </section>
+
+    <section id="menu" class="menu">
+      <div class="container">
+        <h2>Our Menu</h2>
+        <div class="filters" role="tablist" aria-label="Menu categories">
+          <button class="filter active" data-cat="all">All</button>
+          <button class="filter" data-cat="coffee">Coffee</button>
+          <button class="filter" data-cat="pastry">Pastries</button>
+          <button class="filter" data-cat="sandwich">Sandwiches</button>
+        </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-item" data-category="coffee">
+          <h3>House Latte</h3>
+          <img src="images/Hot coffee capuccino cup with latte art on wood table at cafe _ Premium AI-generated image.jfif"/>
+          <p class="desc">Velvety steamed milk with our signature espresso blend.</p>
+              <div class="meta">$4.50</div>
+              <div class="card-actions">
+                <button class="btn add-to-cart" data-name="House Latte" data-price="4.5" aria-label="Add House Latte to cart">Add to cart</button>
+              </div>
+        </article>
+
+        <article class="menu-item" data-category="coffee">
+          <h3>Cold Brew</h3>
+          <img src="images/Spiced Vanilla Cold Brew Concentrate.jfif"/>
+          <p class="desc">24-hour steeped coffee for a smooth, rich taste.</p>
+            <div class="meta">$3.75</div>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Cold Brew" data-price="3.75" aria-label="Add Cold Brew to cart">Add to cart</button>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="pastry">
+          <h3>Almond Croissant</h3>
+          <img src="images/Quick & Easy Chocolate Almond Croissants.jfif"/>
+          <p class="desc">Flaky, buttery, with a sweet almond filling.</p>
+            <div class="meta">$3.25</div>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Almond Croissant" data-price="3.25" aria-label="Add Almond Croissant to cart">Add to cart</button>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="sandwich">
+          <h3>Avocado Toast</h3>
+          <img src="images/1 Perfect Avocado Toast Recipe You'll Crave Daily - Wilingga Recipes.jfif"/>
+          <p class="desc">Sourdough, smashed avocado, chili flakes.</p>
+            <div class="meta">$6.25</div>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Avocado Toast" data-price="6.25" aria-label="Add Avocado Toast to cart">Add to cart</button>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="pastry">
+          <h3>Blueberry Muffin</h3>
+          <img src="images/blueberry muffin.jfif"/>
+          <p class="desc">Fresh-baked daily with wild blueberries and lemon zest.</p>
+            <div class="meta">$3.25</div>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Blueberry Muffin" data-price="3.25" aria-label="Add Blueberry Muffin to cart">Add to cart</button>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="sandwich">
+          <h3>Turkey Pesto Panini</h3>
+          <img src="images/Grilled Chicken Pesto Panini - melty, cheesy, and packed with flavor!.jfif"/>
+          <p class="desc">Smoked turkey, fresh mozzarella, homemade pesto on sourdough.</p>
+            <div class="meta">$8.50</div>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Turkey Pesto Panini" data-price="8.5" aria-label="Add Turkey Pesto Panini to cart">Add to cart</button>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="coffee">
+          <h3>Caramel Macchiato</h3>
+          <img src="images/Macro-Friendly Iced Caramel Macchiato Monday mornings call for a little extra caffeine…and a 13g protein boost doesn’t hurt either 😉 🥤 Comment “recipe” and I’ll send you the direct link to the full recipe wi.jfif"/>
+          <p class="desc">Espresso marked with vanilla and caramel, topped with foam.</p>
+            <div class="meta">$4.75</div>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Caramel Macchiato" data-price="4.75" aria-label="Add Caramel Macchiato to cart">Add to cart</button>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="pastry">
+          <h3>Pain au Chocolat</h3>
+          <img src="images/Easy Chocolate Croissants – Flaky, Buttery & Irresistible!.jfif"/>
+          <p class="desc">Flaky croissant filled with dark chocolate batons.</p>
+            <div class="meta">$3.95</div>
+            <div class="card-actions">
+              <button class="btn add-to-cart" data-name="Pain au Chocolat" data-price="3.95" aria-label="Add Pain au Chocolat to cart">Add to cart</button>
+            </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Cart panel -->
+    <aside id="cartPanel" class="cart-panel" aria-hidden="true">
+        <div class="cart-header">
+          <h3>Your Cart</h3>
+          <button id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+          <div class="cart-total">Total: $<span id="cartTotal">0.00</span></div>
+          <div class="cart-actions">
+            <button id="clearCart" class="btn outline">Clear</button>
+            <button id="checkoutBtn" class="btn primary">Checkout</button>
+          </div>
+        </div>
+      </aside>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Us</h2>
+        <p>Welcome to LABUBU, your neighborhood artisanal café. We're passionate about crafting the perfect cup of coffee and creating delightful pastries that bring joy to your day. Our expert baristas roast coffee in small batches to ensure peak flavor, while our talented bakers create fresh pastries daily using locally-sourced ingredients.</p>
+        <p>Since opening our doors, we've been committed to creating a warm, inviting space where our community can gather, work, or simply enjoy a moment of peace with a perfectly brewed cup of coffee.</p>
+      </div>
+    </section>
+
+    <section id="reservations" class="reservations">
+      <div class="container">
+        <h2>Reserve a Table</h2>
+      <form id="reservationForm" class="form-grid" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="date">Date & Time</label>
+        <input id="date" name="date" type="datetime-local" required />
+
+        <label for="party">Party Size</label>
+        <input id="party" name="party" type="number" min="1" max="20" value="2" required />
+
+        <div class="full">
+          <button class="btn primary" type="submit">Request Reservation</button>
+        </div>
+        <div class="full" id="formMsg" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact</h2>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <h3>Address</h3>
+            <p>123 Bean St, Brewtown, BK 10001</p>
+          </div>
+
+          <div class="contact-item">
+            <h3>Email</h3>
+            <p><a href="mailto:hello@labubu.example">hello@labubu.example</a></p>
+          </div>
+
+          <div class="contact-item">
+            <h3>Phone</h3>
+            <p><a href="tel:+15551234567">(555) 123-4567</a></p>
+          </div>
+
+          <div class="contact-item">
+            <h3>Opening Hours</h3>
+            <p>Mon–Fri: 7:00 — 18:00<br>Sat–Sun: 8:00 — 16:00</p>
+          </div>
+
+          <div class="contact-item full">
+            <h3>Connect with us</h3>
+            <div class="social-links" aria-label="Social links">
+              <a href="#" aria-label="Instagram">
+                <!-- Instagram SVG -->
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.3A4.7 4.7 0 1 0 16.7 13 4.7 4.7 0 0 0 12 8.3zm5.2-.9a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z"/></svg>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <!-- Facebook SVG -->
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2.2V12h2.2V9.8c0-2.2 1.3-3.4 3.3-3.4.9 0 1.8.1 1.8.1v2h-1c-1 0-1.3.6-1.3 1.2V12h2.3l-.4 2.9h-1.9v7A10 10 0 0 0 22 12z"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter">
+                <!-- Twitter SVG -->
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.4-1.8-.6.4-1.3.7-2 .9A3.3 3.3 0 0 0 12 9.2c0 .3 0 .7.1 1C8.1 10.1 5 8.1 3 5.3c-.4.8-.2 1.7.3 2.4C4 8 3.4 8 3 7.9c0 1.8 1.2 3.3 3 3.6-.5.1-1 .1-1.5 0 .4 1.5 1.6 2.6 3 2.7A6.8 6.8 0 0 1 2 18.6a9.6 9.6 0 0 0 5.2 1.5c6.2 0 9.6-5.1 9.6-9.6v-.4c.7-.5 1.3-1.1 1.8-1.8-.6.3-1.3.5-2 .6z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> LABUBU — Crafted with care.</div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
